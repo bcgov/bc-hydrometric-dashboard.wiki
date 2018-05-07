@@ -6,6 +6,7 @@
   * Hydat - Current year flow
   * Daily csv - last 30 days of flow rolled up by day or hour?
   * Hourly csv - last 3 days of [max,average, median,min] flow by hour
+  * Station peak flow return interval
 
 3. Snow pillow data to be incorporated with hydrometric graphs
   *  delta snow depth from sometime
